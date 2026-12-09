@@ -130,7 +130,7 @@ A project concept designed to connect surplus food with people in need.
 - Focused on food donation coordination.
 - Designed around a socially useful solution.
 
-###💜 03. Personal Portfolio Website
+💜 03. Personal Portfolio Website
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square"/> <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square"/>
 
