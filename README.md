@@ -142,17 +142,24 @@ A personal website showcasing my skills, projects, and professional profile.
 
 ---
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+<h2 align="center">📊 GitHub Analytics</h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="49%" />
+</p>
 
-<a href="https://github.com/santhosh-sk-46">
-  <img src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
-</a>
+<h2 align="center">🔥 Contribution Streak</h2>
 
-<a href="https://github.com/santhosh-sk-46">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
-</a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=santhosh-sk-46&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%" />
+</p>
+
+<h2 align="center">🐍 Contribution Graph</h2>
+
+<p align="center">
+  <img src="https://github.com/santhosh-sk-46/santhosh-sk-46/blob/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%" />
+</p>
 
 <br/><br/>
 
