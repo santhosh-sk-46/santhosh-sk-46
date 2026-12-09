@@ -1,5 +1,3 @@
-<!-- Replace every YOUR_USERNAME below with your actual GitHub username -->
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=SANTHOSHKUMAR+R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=CSE+Student+%7C+Web+Developer+%7C+UI%2FUX+%26+Graphic+Designer&descAlignY=62&descSize=16" width="100%"/>
 
 <div align="center">
@@ -74,7 +72,7 @@ public class Santhoshkumar {
 
 <div align="center">
   <a href="https://github.com/santhosh-sk-46">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" />
   </a>
   <a href="https://github.com/santhosh-sk-46">
     <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" />
