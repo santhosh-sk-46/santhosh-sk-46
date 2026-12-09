@@ -1,5 +1,5 @@
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=SANTHOSHKUMAR+R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=CSE+Graduate+%7C+Web+Developer+%7C+UI%2FUX+%26+Graphic+Designer&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=180&amp;section=header" width="100%"/>
 
 <div align="center">
 
