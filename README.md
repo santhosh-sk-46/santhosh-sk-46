@@ -142,32 +142,36 @@ A personal website showcasing my skills, projects, and professional profile.
 
 ---
 
+
 <h2 align="center">📊 GitHub Analytics</h2>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="49%" />
-</p>
+<div align="center">
 
-<h2 align="center">🔥 Contribution Streak</h2>
+  <img src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="GitHub Stats" />
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=santhosh-sk-46&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%" />
-</p>
-
-<h2 align="center">🐍 Contribution Graph</h2>
-
-<p align="center">
-  <img src="https://github.com/santhosh-sk-46/santhosh-sk-46/blob/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%" />
-</p>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=santhosh-sk-46&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=7C3AED&amp;fire=DB2777&amp;currStreakLabel=60A5FA" alt="GitHub streak"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="Top Languages" />
 
 </div>
 
----
+<h2 align="center">🔥 Contribution Streak</h2>
+
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com?user=santhosh-sk-46&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=DB2777&currStreakLabel=60A5FA" width="70%" alt="GitHub Contribution Streak" />
+
+</div>
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/santhosh-sk-46/santhosh-sk-46/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation" />
+
+</div>
+
+<br/>
+<hr/>
+
 
 <h2 align="center">🎓 EDUCATION</h2>
 
