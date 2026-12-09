@@ -1,124 +1,181 @@
 
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2563EB,50:7C3AED,100:DB2777&amp;height=220&amp;section=header&amp;text=SANTHOSHKUMAR%20R&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=WEB%20DEVELOPER%20%7C%20UI%2FUX%20DESIGNER&amp;descAlignY=58&amp;descSize=17" width="100%"/>
+
 <div align="center">
 
-# Santhoshkumar R
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=900&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Welcome+to+my+GitHub+profile!;Turning+ideas+into+digital+experiences;Code.+Create.+Innovate.;Always+learning+and+building." alt="Typing SVG"/>
 
-### Computer Science Graduate | Web Developer | UI/UX Designer
+<br/>
 
-Building practical digital solutions through code, design, and technology.
+<a href="https://www.linkedin.com/in/santhosh-kumar-9025sk">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:ravisanthosh1981@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/santhosh-sk-46">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/santhosh-kumar-9025sk)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail)](mailto:ravisanthosh1981@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/santhosh-sk-46)
-![Profile Views](https://komarev.com/ghpvc/?username=santhosh-sk-46&color=2563EB&style=flat-square&label=PROFILE+VIEWS)
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=santhosh-sk-46&amp;label=PROFILE+VISITORS&amp;color=7C3AED&amp;style=for-the-badge" alt="Profile visitors"/>
 
 </div>
 
 ---
 
-## About Me
+<h2 align="center">🌌 ABOUT ME</h2>
 
-I am a Computer Science and Engineering graduate interested in web development, UI/UX design, and emerging technologies. I enjoy combining technical knowledge with creative thinking to build useful, user-friendly digital experiences.
+<div align="center">
 
-- **Degree:** B.E. Computer Science and Engineering
-- **Graduation:** 2026
-- **CGPA:** 8.0
-- **Location:** Srivilliputtur, Tamil Nadu, India
-- **Interests:** Web Development, UI/UX Design, Blockchain, Automation
+### Hello! I'm Santhoshkumar R
 
----
+**Computer Science Graduate | Developer | Creative Thinker**
 
-## Technical Skills
+</div>
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, C, C++, Java |
-| Web Development | HTML5, CSS3, JavaScript, Django |
-| Platforms | Salesforce, UiPath |
-| Blockchain | Solidity, Web3.js |
-| Design | Figma, Graphic Design, UI/UX |
-| Tools | Git, GitHub, VS Code |
-| Operating Systems | Windows, Linux |
+I'm a Computer Science and Engineering graduate passionate about building meaningful digital experiences. I enjoy combining programming, creative design, and problem-solving to develop practical solutions.
+
+| 🎓 Education | 💡 Profile |
+|:--|:--|
+| B.E. Computer Science & Engineering | Web Development |
+| **CGPA: 8.0** | UI/UX Design |
+| Class of 2026 | Blockchain & Automation |
+| Srivilliputtur, Tamil Nadu | Creative Technology |
+
+> "Great ideas deserve great design and clean code."
 
 ---
 
-## Experience
+<h2 align="center">⚡ TECHNICAL UNIVERSE</h2>
 
-**Web Development Intern — Saiket Systems**
+<div align="center">
 
-*Coimbatore | Jan – Feb 2026*
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java" alt="Programming languages"/>
+
+### 🌐 Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,django" alt="Web development"/>
+
+### 🎨 Design & Creative Tools
+
+<img src="https://skillicons.dev/icons?i=figma,ps" alt="Design tools"/>
+
+### 🧰 Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows" alt="Development tools"/>
+
+### ☁️ Platforms & Technologies
+
+<img src="https://img.shields.io/badge/SALESFORCE-00A1E0?style=for-the-badge&amp;logo=salesforce&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/UIPATH-FA4616?style=for-the-badge&amp;logo=uipath&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/BLOCKCHAIN-6D28D9?style=for-the-badge&amp;logo=ethereum&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/SOLIDITY-363636?style=for-the-badge&amp;logo=solidity&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/WEB3.JS-F16822?style=for-the-badge&amp;logo=web3.js&amp;logoColor=white"/>
+
+</div>
+
+---
+
+<h2 align="center">💼 PROFESSIONAL EXPERIENCE</h2>
+
+### <img src="https://img.shields.io/badge/01-WEB%20DEVELOPMENT-2563EB?style=flat-square"/> Web Development Intern
+
+**Saiket Systems | Coimbatore | Jan – Feb 2026**
 
 - Worked on web development tasks and responsive interfaces.
 - Practiced front-end development technologies.
 - Improved technical and problem-solving skills.
 
-**UI/UX Design Intern — Phoenix Softech**
+### <img src="https://img.shields.io/badge/02-UI%2FUX%20DESIGN-9333EA?style=flat-square"/> UI/UX Design Intern
 
-*Madurai | Dec 2025*
+**Phoenix Softech | Madurai | Dec 2025**
 
 - Explored user-centered design principles.
 - Worked on wireframes and interface layouts.
-- Focused on improving usability and user experience.
+- Focused on usability and user experience.
 
-**IoT Workshop — MIT College**
+### <img src="https://img.shields.io/badge/03-IOT%20WORKSHOP-0891B2?style=flat-square"/> IoT Workshop
 
-*Chennai | Aug 2025*
+**MIT College | Chennai | Aug 2025**
 
 - Gained practical exposure to Internet of Things concepts.
 - Explored connected devices and real-time applications.
 
 ---
 
-## Featured Projects
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-### 1. Certificate Authentication System
-**Technologies:** Blockchain, Solidity, Web3.js, JavaScript
+### 🟣 01. Certificate Authentication System
 
-- Developed a blockchain-based certificate authentication system.
-- Enables certificate verification using unique digital hashes.
-- Includes QR-based certificate verification.
-- Focuses on certificate integrity and tamper resistance.
+<img src="https://img.shields.io/badge/BLOCKCHAIN-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/SOLIDITY-363636?style=flat-square"/> <img src="https://img.shields.io/badge/WEB3.JS-F16822?style=flat-square"/> <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square"/>
 
-### 2. Leftover Food Supply to the Needy
-**Technology:** Salesforce
+A blockchain-based certificate management and verification platform.
 
-- Designed a platform concept to connect surplus food with people in need.
-- Explored Salesforce CRM and application workflows.
+- Generates tamper-resistant digital certificates.
+- Uses unique cryptographic hashes for verification.
+- Supports QR-code-based certificate authentication.
+- Built around certificate integrity and transparency.
 
-### 3. Personal Portfolio Website
-**Technologies:** HTML, CSS, JavaScript
+### 🔵 02. Leftover Food Supply to the Needy
 
-- Created a personal portfolio to showcase skills and projects.
-- Focused on responsive design and clean presentation.
+<img src="https://img.shields.io/badge/SALESFORCE-00A1E0?style=flat-square"/> <img src="https://img.shields.io/badge/CRM-2563EB?style=flat-square"/>
+
+A project concept designed to connect surplus food with people in need.
+
+- Explored Salesforce CRM features.
+- Focused on food donation coordination.
+- Designed around a socially useful solution.
+
+### 🩷 03. Personal Portfolio Website
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square"/> <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square"/>
+
+A personal website showcasing my skills, projects, and professional profile.
+
+- Responsive website layout.
+- Clean user interface.
+- Personal branding and project presentation.
 
 ---
 
-## GitHub Statistics
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&show_icons=true&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/santhosh-sk-46">
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=60A5FA&amp;icon_color=C084FC&amp;text_color=E2E8F0" alt="GitHub stats"/>
+</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&layout=compact&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/santhosh-sk-46">
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=60A5FA&amp;text_color=E2E8F0" alt="Top languages"/>
+</a>
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=santhosh-sk-46&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=7C3AED&amp;fire=DB2777&amp;currStreakLabel=60A5FA" alt="GitHub streak"/>
 
 </div>
 
 ---
 
-## Education
+<h2 align="center">🎓 EDUCATION</h2>
 
 | Qualification | Institution | Year | Score |
-|---|---|---:|---:|
+|:--|:--|:--:|:--:|
 | B.E. Computer Science & Engineering | P.S.R.R College of Engineering, Sivakasi | 2026 | **CGPA: 8.0** |
 | Higher Secondary (12th) | G.S. Hindu Higher Secondary School | 2022 | 71% |
 | SSLC (10th) | G.S. Hindu Higher Secondary School | 2020 | 75% |
 
 ---
 
-## Certifications
+<h2 align="center">🏆 CERTIFICATIONS</h2>
 
 | Certification | Organization | Year |
-|---|---|---:|
+|:--|:--|:--:|
 | Robotic Process Automation | UiPath Academy | 2026 |
 | Web Development | Apollo Computers | 2025 |
 | Graphic Designing | Apollo Computers | 2025 |
@@ -127,28 +184,52 @@ I am a Computer Science and Engineering graduate interested in web development, 
 
 ---
 
-## Currently Learning
+<h2 align="center">📚 CURRENTLY EXPLORING</h2>
 
-- Robotic Process Automation using UiPath
-- Blockchain and Smart Contracts
-- Salesforce CRM
-- UI/UX Design and Prototyping
-- Modern Web Development
+<div align="center">
+
+<img src="https://img.shields.io/badge/UiPath-Automation-FA4616?style=for-the-badge&amp;logo=uipath&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/Blockchain-Smart%20Contracts-7C3AED?style=for-the-badge&amp;logo=ethereum&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/Salesforce-CRM-00A1E0?style=for-the-badge&amp;logo=salesforce&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/UI%2FUX-Design-F24E1E?style=for-the-badge&amp;logo=figma&amp;logoColor=white"/>
+<img src="https://img.shields.io/badge/Web-Development-2563EB?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"/>
+
+</div>
 
 ---
 
-## Beyond Technology
+<h2 align="center">✨ BEYOND THE SCREEN</h2>
 
-I enjoy cooking, gaming, drawing, creative designing, writing, and exploring new technologies.
+<div align="center">
+
+🎨 Drawing & Creative Design &nbsp; | &nbsp; 🍳 Cooking
+
+🎮 Gaming &nbsp; | &nbsp; 🎬 Movies & Web Series
+
+✍️ Writing &nbsp; | &nbsp; 💡 Exploring New Ideas
+
+</div>
 
 ---
 
 <div align="center">
 
-### Let's Connect
+<h2>🤝 LET'S BUILD SOMETHING GREAT</h2>
 
 **Open to opportunities in Web Development, UI/UX Design, and Software Engineering.**
 
-[LinkedIn](https://www.linkedin.com/in/santhosh-kumar-9025sk) · [GitHub](https://github.com/santhosh-sk-46) · [Email](mailto:ravisanthosh1981@gmail.com)
+<a href="https://www.linkedin.com/in/santhosh-kumar-9025sk">
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/>
+</a>
+
+<a href="mailto:ravisanthosh1981@gmail.com">
+<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-Email-DB2777?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/>
+</a>
+
+<br/><br/>
+
+*Thanks for visiting my profile!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2563EB,50:7C3AED,100:DB2777&amp;height=130&amp;section=footer" width="100%"/>
 
 </div>
