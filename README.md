@@ -147,11 +147,11 @@ A personal website showcasing my skills, projects, and professional profile.
 <div align="center">
 
 <a href="https://github.com/santhosh-sk-46">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=60A5FA&amp;icon_color=C084FC&amp;text_color=E2E8F0" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
 </a>
 
 <a href="https://github.com/santhosh-sk-46">
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=60A5FA&amp;text_color=E2E8F0" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
 </a>
 
 <br/><br/>
