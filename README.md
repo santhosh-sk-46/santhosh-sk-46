@@ -145,9 +145,6 @@ A personal website showcasing my skills, projects, and professional profile.
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
-
-<h2 align="center">🔥 Contribution Streak</h2>
-
 <div align="center">
 
   <img src="https://streak-stats.demolab.com?user=santhosh-sk-46&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=DB2777&currStreakLabel=60A5FA" width="70%" alt="GitHub Contribution Streak" />
