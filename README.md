@@ -145,13 +145,6 @@ A personal website showcasing my skills, projects, and professional profile.
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=santhosh-sk-46&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="GitHub Stats" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-sk-46&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="Top Languages" />
-
-</div>
 
 <h2 align="center">🔥 Contribution Streak</h2>
 
@@ -163,11 +156,7 @@ A personal website showcasing my skills, projects, and professional profile.
 
 <h2 align="center">🐍 Contribution Snake</h2>
 
-<div align="center">
 
-  <img src="https://raw.githubusercontent.com/santhosh-sk-46/santhosh-sk-46/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation" />
-
-</div>
 
 <br/>
 <hr/>
